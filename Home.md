@@ -3,15 +3,15 @@
 讲师：小马哥
 
 ---
-## SPRING IOC
+## Spring IoC
 
 [spring-ioc](note/01-spring-ioc.md)
 
-## SPRING BEAN
+## Spring Bean
 
 [spring-bean](note/02-spring-bean.md)
 
 ## Spring IoC Dependency Lookup
 
-[依赖查找 spring-ioc-dependency-lookup](note/03-spring-ioc-dependency-lookup.md)
+[spring-ioc-dependency-lookup](note/03-spring-ioc-dependency-lookup.md)
 
