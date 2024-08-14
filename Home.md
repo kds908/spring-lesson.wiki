@@ -1,4 +1,3 @@
-Welcome to the spring-lesson wiki!
 # Think In Spring
 
 讲师：小马哥
